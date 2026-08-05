@@ -103,6 +103,7 @@ export const education = [
   },
 ];
 
+/*
 export const projects = [
 
   {
@@ -137,3 +138,4 @@ export const projects = [
     webapp: "",
   },
 ];
+*/

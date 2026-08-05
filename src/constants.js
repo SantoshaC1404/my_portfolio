@@ -24,41 +24,7 @@ import chatImage from "./assets/work_logo/chatapp_reference.jpg";
 import scmLogo from "./assets/work_logo/scm_logo.png";
 import authAppImage from "./assets/work_logo/auth_app.png";
 
-export const SkillsInfo = [
-  {
-    title: "Frontend",
-    skills: [
-      { name: "React JS", logo: reactjsLogo },
-      { name: "Redux", logo: reduxLogo },
-      { name: "Angular", logo: angularLogo },
-    ],
-  },
-  {
-    title: "Backend",
-    skills: [
-      { name: "Java", logo: javaLogo },
-      { name: "Springboot", logo: springbootLogo },
-      { name: "Python", logo: pythonLogo },
-      { name: "FastAPI", logo: fastAPILogoLogo },
-    ],
-  },
-  {
-    title: "Database",
-    skills: [
-      { name: "MySQL", logo: mysqlLogo },
-      { name: "MongoDB", logo: mongodbLogo },
-    ],
-  },
-  {
-    title: "Tools",
-    skills: [
-      { name: "Git", logo: gitLogo },
-      { name: "GitHub", logo: githubLogo },
-      { name: "Postman", logo: postmanLogo },
-      { name: "Docker", logo: dockerLogo },
-    ],
-  },
-];
+
 
 export const experiences = [
   {

@@ -141,6 +141,12 @@ A contact management app with CRUD operations, user authentication, and responsi
 
 ---
 
+⚙️ VDC Automation
+An automation project designed to streamline and simplify VDC-related workflows through software-driven processes. The project focuses on reducing manual effort, improving operational efficiency, and providing a more structured approach to VDC automation.
+Stack: Java, Spring Boot, React JS, MySQL
+
+---
+
 ## 👨‍💻 About Me
 
 I'm **Santosha C**, a Fullstack Developer with 1.6+ years of experience building scalable web applications. Currently working as a **Trainee Engineer at Bharat Electronics Limited (BEL)**, specializing in Java, Spring Boot, React.js, and modern backend technologies.

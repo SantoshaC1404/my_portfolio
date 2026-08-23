@@ -10,7 +10,6 @@ const About = () => {
       className="py-16 px-[5vw] md:px-[4vw] lg:px-[12vw] font-sans mt-1 md:mt-6 lg:mt-1"
     >
       <div className="flex flex-col-reverse md:flex-row justify-between items-center gap-10 md:gap-16">
-
         {/* Left Side - Text Content */}
         <div className="md:w-1/2 text-center md:text-left">
           {/* Name */}
@@ -45,7 +44,7 @@ const About = () => {
           <p className="text-gray-400 text-base md:text-base leading-relaxed mb-3">
             I'm a passionate Fullstack Developer with{" "}
             <span className="text-white font-semibold">
-              1.10+ years of experience
+              2+ years of experience
             </span>{" "}
             building scalable, performant web applications from the ground up.
           </p>
@@ -60,7 +59,7 @@ const About = () => {
           {/* Stats Row */}
           <div className="flex justify-center md:justify-start gap-8 mb-8">
             <div className="text-center">
-              <p className="text-2xl font-bold text-purple-400">1.10+</p>
+              <p className="text-2xl font-bold text-purple-400">2+</p>
               <p className="text-gray-500 text-xs mt-1">Years Exp.</p>
             </div>
             <div className="w-px bg-gray-700"></div>
